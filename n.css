@@ -1,0 +1,15 @@
+p{
+    color:red;
+    background-position: 0cap;
+    background-color: blue;
+    font-family:cursive;
+}
+img{
+    width: 250px;
+    height: 500px;
+}
+button{
+    font-family: cursive;
+    background-color: blue;
+    color:crimson
+}
